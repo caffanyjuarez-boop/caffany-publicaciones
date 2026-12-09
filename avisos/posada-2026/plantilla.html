@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{--cafe:#3b2112;--cafe2:#5a341c;--crema:#f6ecdc;--oro:#e8b04a;--rojo:#d6322f;--verde:#2f8f4e;--rosa:#e85b9a;--morado:#7a4cc2;--naranja:#f08a24}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:var(--w);height:var(--h)}
+body{font-family:Montserrat,sans-serif;background:radial-gradient(120% 80% at 50% 35%,#5c341b 0%,var(--cafe) 60%,#2a170c 100%);color:var(--crema);overflow:hidden;position:relative}
+.papel{position:absolute;top:0;left:0;width:100%;height:calc(var(--u)*17)}
+.cuerda{position:absolute;top:calc(var(--u)*1.2);left:0;right:0;height:3px;background:#c9a774}
+.banderas{display:flex;justify-content:space-between;padding:0 calc(var(--u)*1)}
+.b{width:calc(var(--u)*11);height:calc(var(--u)*14);margin-top:calc(var(--u)*1.2);clip-path:polygon(0 0,100% 0,100% 82%,88% 100%,76% 82%,64% 100%,50% 82%,36% 100%,24% 82%,12% 100%,0 82%);position:relative}
+.b::after{content:"";position:absolute;inset:18% 18% 30% 18%;background:rgba(0,0,0,.18);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.cont{position:absolute;left:0;right:0;top:calc(var(--u)*var(--top));display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 calc(var(--u)*7)}
+.aviso{font-weight:800;letter-spacing:.35em;color:var(--oro);font-size:calc(var(--u)*3.6)}
+.fecha{margin-top:calc(var(--u)*1.6);font-weight:700;font-size:calc(var(--u)*4.4);letter-spacing:.04em}
+.grande{font-family:Anton,sans-serif;text-transform:uppercase;line-height:.95;margin-top:calc(var(--u)*2.6);font-size:calc(var(--u)*11.5);letter-spacing:.01em}
+.grande span{color:var(--oro);display:block;font-size:1.18em}
+.posada{font-family:Pacifico,cursive;color:#ffd27a;font-size:calc(var(--u)*7);margin-top:calc(var(--u)*3);line-height:1.2}
+.texto{margin-top:calc(var(--u)*2.6);font-weight:500;font-size:calc(var(--u)*3.6);line-height:1.4;max-width:calc(var(--u)*80)}
+.texto b{font-weight:800;color:var(--oro)}
+.pie{position:absolute;left:0;right:0;bottom:0;height:calc(var(--u)*var(--pie));background:#fff;display:flex;align-items:center;justify-content:center;gap:calc(var(--u)*4)}
+.pie img{height:92%}
+.gracias{font-weight:700;color:var(--cafe);font-size:calc(var(--u)*3.4);line-height:1.35;text-align:left}
+.gracias small{display:block;font-weight:600;font-size:.8em;color:#8a5a33}
+.estrella{position:absolute;color:var(--oro);opacity:.85}
+</style></head><body>
+<div class="papel"><div class="cuerda"></div><div class="banderas">
+<div class="b" style="background:var(--rojo)"></div><div class="b" style="background:var(--verde)"></div><div class="b" style="background:var(--oro)"></div><div class="b" style="background:var(--rosa)"></div><div class="b" style="background:var(--morado)"></div><div class="b" style="background:var(--naranja)"></div><div class="b" style="background:var(--rojo)"></div><div class="b" style="background:var(--verde)"></div>
+</div></div>
+<div class="estrella" style="left:7%;top:var(--e1);font-size:calc(var(--u)*5)">✦</div>
+<div class="estrella" style="right:8%;top:var(--e2);font-size:calc(var(--u)*4)">✦</div>
+
+<div class="cont">
+  <div class="aviso">AVISO</div>
+  <div class="fecha">Miércoles 9 de diciembre</div>
+  <div class="grande">Cerramos a las<span>6:00 PM</span></div>
+  <div class="posada">¡Es nuestra posada!</div>
+  <div class="texto">Este día atendemos hasta las <b>6 de la tarde</b> para celebrar con todo nuestro equipo.<br>El <b>jueves 10</b> te esperamos en nuestro horario de siempre.</div>
+</div>
+<div class="pie"><img src="logo.jpg"><div class="gracias">¡Gracias por tu comprensión!<small>Felices fiestas 🎄</small></div></div>
+</body></html>
