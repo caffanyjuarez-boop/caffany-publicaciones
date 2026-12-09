@@ -1,41 +1,61 @@
 <!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
 <style>
-:root{--cafe:#3b2112;--cafe2:#5a341c;--crema:#f6ecdc;--oro:#e8b04a;--rojo:#d6322f;--verde:#2f8f4e;--rosa:#e85b9a;--morado:#7a4cc2;--naranja:#f08a24}
+:root{--crema:#fbf3e4;--oro:#e9bb5a;--oro2:#f6d68f;--rojo:#c8102e}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:var(--w);height:var(--h)}
-body{font-family:Montserrat,sans-serif;background:radial-gradient(120% 80% at 50% 35%,#5c341b 0%,var(--cafe) 60%,#2a170c 100%);color:var(--crema);overflow:hidden;position:relative}
-.papel{position:absolute;top:0;left:0;width:100%;height:calc(var(--u)*17)}
-.cuerda{position:absolute;top:calc(var(--u)*1.2);left:0;right:0;height:3px;background:#c9a774}
-.banderas{display:flex;justify-content:space-between;padding:0 calc(var(--u)*1)}
-.b{width:calc(var(--u)*11);height:calc(var(--u)*14);margin-top:calc(var(--u)*1.2);clip-path:polygon(0 0,100% 0,100% 82%,88% 100%,76% 82%,64% 100%,50% 82%,36% 100%,24% 82%,12% 100%,0 82%);position:relative}
-.b::after{content:"";position:absolute;inset:18% 18% 30% 18%;background:rgba(0,0,0,.18);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
-.cont{position:absolute;left:0;right:0;top:calc(var(--u)*var(--top));display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 calc(var(--u)*7)}
-.aviso{font-weight:800;letter-spacing:.35em;color:var(--oro);font-size:calc(var(--u)*3.6)}
-.fecha{margin-top:calc(var(--u)*1.6);font-weight:700;font-size:calc(var(--u)*4.4);letter-spacing:.04em}
-.grande{font-family:Anton,sans-serif;text-transform:uppercase;line-height:.95;margin-top:calc(var(--u)*2.6);font-size:calc(var(--u)*11.5);letter-spacing:.01em}
-.grande span{color:var(--oro);display:block;font-size:1.18em}
-.posada{font-family:Pacifico,cursive;color:#ffd27a;font-size:calc(var(--u)*7);margin-top:calc(var(--u)*3);line-height:1.2}
-.texto{margin-top:calc(var(--u)*2.6);font-weight:500;font-size:calc(var(--u)*3.6);line-height:1.4;max-width:calc(var(--u)*80)}
-.texto b{font-weight:800;color:var(--oro)}
-.pie{position:absolute;left:0;right:0;bottom:0;height:calc(var(--u)*var(--pie));background:#fff;display:flex;align-items:center;justify-content:center;gap:calc(var(--u)*4)}
-.pie img{height:92%}
-.gracias{font-weight:700;color:var(--cafe);font-size:calc(var(--u)*3.4);line-height:1.35;text-align:left}
-.gracias small{display:block;font-weight:600;font-size:.8em;color:#8a5a33}
-.estrella{position:absolute;color:var(--oro);opacity:.85}
+body{font-family:Montserrat,sans-serif;color:var(--crema);overflow:hidden;position:relative;
+background:radial-gradient(90% 60% at 50% 38%,#1f5a40 0%,#123826 55%,#0b2419 100%)}
+body::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,240,200,.55) 1px,transparent 1.6px),radial-gradient(rgba(255,240,200,.35) 1px,transparent 1.4px);background-size:calc(var(--u)*9) calc(var(--u)*9),calc(var(--u)*13) calc(var(--u)*13);background-position:0 0,calc(var(--u)*4) calc(var(--u)*6);opacity:.35}
+svg.luces{position:absolute;top:0;left:0;width:100%;height:calc(var(--u)*16)}
+.marco{position:absolute;inset:calc(var(--u)*2.2);border:2px solid rgba(233,187,90,.55);border-radius:calc(var(--u)*1.5);pointer-events:none;bottom:calc(var(--u)*(var(--pie) + 2.2))}
+.cont{position:absolute;left:0;right:0;top:calc(var(--u)*var(--top));display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 calc(var(--u)*8)}
+.estrella{width:calc(var(--u)*11);height:calc(var(--u)*11)}
+.aviso{margin-top:calc(var(--u)*1.5);font-weight:800;letter-spacing:.4em;color:var(--oro);font-size:calc(var(--u)*3.2)}
+.fecha{margin-top:calc(var(--u)*1.2);font-weight:600;font-size:calc(var(--u)*4.3)}
+.grande{font-family:Anton,sans-serif;text-transform:uppercase;line-height:.95;margin-top:calc(var(--u)*2.2);font-size:calc(var(--u)*11);}
+.grande span{display:block;font-size:1.2em;background:linear-gradient(180deg,var(--oro2),var(--oro) 55%,#c8902f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.posada{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;color:var(--oro2);font-size:calc(var(--u)*6.4);margin-top:calc(var(--u)*2.8)}
+.linea{width:calc(var(--u)*22);height:2px;background:linear-gradient(90deg,transparent,var(--oro),transparent);margin:calc(var(--u)*2.4) 0}
+.texto{font-weight:500;font-size:calc(var(--u)*3.5);line-height:1.45;max-width:calc(var(--u)*78)}
+.texto b{font-weight:800;color:var(--oro2)}
+.pie{position:absolute;left:0;right:0;bottom:0;height:calc(var(--u)*var(--pie));background:#fff;display:flex;align-items:center;justify-content:center;gap:calc(var(--u)*4);border-top:calc(var(--u)*.8) solid var(--rojo)}
+.pie img{height:90%}
+.gracias{font-weight:700;color:#3b2112;font-size:calc(var(--u)*3.4);line-height:1.35;text-align:left}
+.gracias small{display:block;font-weight:600;font-size:.8em;color:#1f5a40}
 </style></head><body>
-<div class="papel"><div class="cuerda"></div><div class="banderas">
-<div class="b" style="background:var(--rojo)"></div><div class="b" style="background:var(--verde)"></div><div class="b" style="background:var(--oro)"></div><div class="b" style="background:var(--rosa)"></div><div class="b" style="background:var(--morado)"></div><div class="b" style="background:var(--naranja)"></div><div class="b" style="background:var(--rojo)"></div><div class="b" style="background:var(--verde)"></div>
-</div></div>
-<div class="estrella" style="left:7%;top:var(--e1);font-size:calc(var(--u)*5)">✦</div>
-<div class="estrella" style="right:8%;top:var(--e2);font-size:calc(var(--u)*4)">✦</div>
-
+<svg class="luces" viewBox="0 0 1000 160" preserveAspectRatio="none" id="luces"></svg>
+<div class="marco"></div>
 <div class="cont">
-  <div class="aviso">AVISO</div>
-  <div class="fecha">Miércoles 9 de diciembre</div>
-  <div class="grande">Cerramos a las<span>6:00 PM</span></div>
-  <div class="posada">¡Es nuestra posada!</div>
-  <div class="texto">Este día atendemos hasta las <b>6 de la tarde</b> para celebrar con todo nuestro equipo.<br>El <b>jueves 10</b> te esperamos en nuestro horario de siempre.</div>
+ <svg class="estrella" viewBox="-100 -100 200 200">
+  <defs><radialGradient id="g"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#e9bb5a"/></radialGradient></defs>
+  <g id="picos"></g>
+  <circle r="40" fill="url(#g)" stroke="#c8902f" stroke-width="3"/>
+ </svg>
+ <div class="aviso">AVISO</div>
+ <div class="fecha">Miércoles 9 de diciembre</div>
+ <div class="grande">Cerramos a las<span>6:00 PM</span></div>
+ <div class="posada">¡Es nuestra posada!</div>
+ <div class="linea"></div>
+ <div class="texto">Este día atendemos hasta las <b>6 de la tarde</b> para celebrar con todo nuestro equipo.<br>El <b>jueves 10</b> te esperamos en nuestro horario de siempre.</div>
 </div>
-<div class="pie"><img src="logo.jpg"><div class="gracias">¡Gracias por tu comprensión!<small>Felices fiestas 🎄</small></div></div>
+<div class="pie"><img src="logo.jpg"><div class="gracias">¡Gracias por tu comprensión!<small>Felices fiestas</small></div></div>
+<script>
+// piñata de 7 picos
+const col=['#c8102e','#e9bb5a','#1f8a5b','#c8102e','#e9bb5a','#1f8a5b','#c8102e'];let s='';
+for(let i=0;i<7;i++){const a=(i*360/7-90)*Math.PI/180,b=a+0.42,c=a-0.42;
+s+=`<polygon points="${Math.cos(b)*36},${Math.sin(b)*36} ${Math.cos(a)*96},${Math.sin(a)*96} ${Math.cos(c)*36},${Math.sin(c)*36}" fill="${col[i]}" stroke="#fbf3e4" stroke-width="3"/>`;
+s+=`<circle cx="${Math.cos(a)*99}" cy="${Math.sin(a)*99}" r="5" fill="#fbf3e4"/>`;}
+document.getElementById('picos').innerHTML=s;
+// guirnalda de luces
+const L=document.getElementById('luces');let h='<defs><filter id="bl"><feGaussianBlur stdDeviation="6"/></filter></defs>';
+const cols=['#ffcf5a','#ff5a5a','#7dff9e','#ffcf5a','#ff8a3d','#fff1b8'];
+const n=4,seg=1000/n;let path='M0,10';
+for(let k=0;k<n;k++){const x0=k*seg,x1=x0+seg;path+=` Q${x0+seg/2},95 ${x1},10`;}
+h+=`<path d="${path}" stroke="#2a1a0f" stroke-width="3" fill="none"/>`;
+let idx=0;for(let k=0;k<n;k++){for(let j=1;j<=5;j++){const t=j/6,x0=k*seg,x=x0+seg*t,y=(1-t)*(1-t)*10+2*(1-t)*t*95+t*t*10;const c=cols[idx++%cols.length];
+h+=`<circle cx="${x}" cy="${y+16}" r="16" fill="${c}" opacity=".55" filter="url(#bl)"/>`;
+h+=`<rect x="${x-4}" y="${y}" width="8" height="8" fill="#3a3a3a"/><ellipse cx="${x}" cy="${y+17}" rx="7" ry="11" fill="${c}"/>`;}}
+L.innerHTML=h;
+</script>
 </body></html>
